@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f5f7;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.topo {
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.topo p {
+  margin-top: 0.5rem;
+  color: #cbd5e1;
+}
+
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.grade-livros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card-livro {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.tag {
+  align-self: flex-start;
+  background-color: #e2e8f0;
+  color: #0f172a;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+.autor {
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+.resumo {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.rodape {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
